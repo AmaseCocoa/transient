@@ -69,14 +69,3 @@ class Router:
 
     def post(self, path):
         return self.route(path, "post")
-
-
-router = Router()
-
-
-@router.post("/test")
-def test():
-    pass
-
-
-print(router._router.find("/test", "get"))
