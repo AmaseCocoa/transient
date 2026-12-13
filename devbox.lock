@@ -1,0 +1,94 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "last_modified": "2026-12-01T01:59:09Z",
+      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd?lastModified=1796090349&narHash=sha256-5srci57zsJ5GoJXaLjCpxTUI%2FD8FJTt%2BuDCcC4gMcC0%3D"
+    },
+    "python@3.15": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "plugin_version": "0.0.5",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#python315",
+      "source": "devbox-search",
+      "version": "3.15.2",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/c06yyxp2r8sfc91c8hzhy18izwvfjj6d-python3-3.15.2",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/c06yyxp2r8sfc91c8hzhy18izwvfjj6d-python3-3.15.2"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/50knq1yy6zyrdrpahgpz23a50nla12h1-python3-3.15.2",
+              "default": true
+            },
+            {
+              "name": "debug",
+              "path": "/nix/store/kaxjjx4qxpm1clkcyd6ph74s0cc6i5rg-python3-3.15.2-debug"
+            }
+          ],
+          "store_path": "/nix/store/50knq1yy6zyrdrpahgpz23a50nla12h1-python3-3.15.2"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/6bglzaziaa56qvxywccbds6n6crvr8kh-python3-3.15.2",
+              "default": true
+            },
+            {
+              "name": "debug",
+              "path": "/nix/store/2dh14lz1w2f6ff4nbqhz159688ni99mm-python3-3.15.2-debug"
+            }
+          ],
+          "store_path": "/nix/store/6bglzaziaa56qvxywccbds6n6crvr8kh-python3-3.15.2"
+        }
+      }
+    },
+    "uv@latest": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#uv",
+      "source": "devbox-search",
+      "version": "0.13.10",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/nzbvln2r35h4225i3s751iikgzwb99k1-uv-0.13.10",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/nzbvln2r35h4225i3s751iikgzwb99k1-uv-0.13.10"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/65kycak3h52q4v0cgv31ir4rlvxv387z-uv-0.13.10",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/65kycak3h52q4v0cgv31ir4rlvxv387z-uv-0.13.10"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/bx4rkvpf3g4wcnr9dzk9fkxp9ajw8dv3-uv-0.13.10",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/bx4rkvpf3g4wcnr9dzk9fkxp9ajw8dv3-uv-0.13.10"
+        }
+      }
+    }
+  }
+}
